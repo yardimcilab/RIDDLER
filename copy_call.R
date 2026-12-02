@@ -1,4 +1,4 @@
-copy_call = function(rid_obj,knn=0,w_size=5,prob_thresh=.025,mult=c(0,.5,1,1.5,2,3)){
+copy_call = function(rid_obj,knn=2,w_size=5,prob_thresh=.025,mult=c(0,.5,1,1.5,2,3)){
   library(stringr)
   library(MASS)
   library(fitdistrplus)
